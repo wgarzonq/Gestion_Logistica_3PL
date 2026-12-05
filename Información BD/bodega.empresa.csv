@@ -1,0 +1,11 @@
+_id,nombre,n_nit,correo,pais,ciudad,direccion,n_telefono1,n_telefono2,departamento
+6af9ed19f3d3649ee588d920,Tecnologias Andinas SAS,901456789-1,contacto@tecnologiasandinas.example,Colombia,Bogota,Calle 100 # 15-20,6014567890,3001234567,Bogota
+6af9ed19f3d3649ee588d921,Soluciones Digitales SAS,900123456-2,contacto@solucionesdigitales.example,Colombia,Medellin,Carrera 43A # 1-50,6044567890,3104567890,Antioquía
+6af9ed19f3d3649ee588d922,Comercializadora del Norte LTDA,800234567-3,ventas@comercializadoranorte.example,Colombia,Cali,Avenida 6N # 25-30,6025678901,,Valle del Cauca
+6af9ed19f3d3649ee588d923,Innovacion Empresarial SAS,901678234-5,info@innovacionempresarial.example,Colombia,Bucaramanga,Calle 36 # 27-15,6076789012,,Santander
+6af9ed19f3d3649ee588d924,Distribuciones Farmaceuticas del Centro SAS,901234567-8,contacto@distribucionescentro.example,Colombia,Bogota,Carrera 30 # 45-60,6013456789,3112345678,Bogota
+6af9ed19f3d3649ee588d925,Logistica Integral Colombiana SAS,900876543-1,info@logisticaintegral.example,Colombia,Barranquilla,Calle 72 # 50-35,6053456789,3156789012,Atlantico
+6af9ed19f3d3649ee588d926,Abastecimientos Medicos Nacionales LTDA,800345678-9,ventas@abastecimientosmedicos.example,Colombia,Pereira,Avenida Circunvalar # 12-40,6063456789,3204567891,Risaralda
+6af9ed19f3d3649ee588d927,Importadora y Distribuidora del Pacifico SAS,901567890-3,contacto@importadorapacifico.example,Colombia,Buenaventura,Carrera 3 # 8-25,6023456789,3185678901,Valle del Cauca
+6af9ed19f3d3649ee588d928,Suministros Industriales de Oriente SAS,900678912-4,comercial@suministrosoriente.example,Colombia,Cucuta,Avenida 0 # 15-42,6074567890,,Norte de Santander
+6af9ed19f3d3649ee588d929,Central de Insumos y Servicios SAS,901789345-6,servicios@centralinsumos.example,Colombia,Manizales,Calle 65 # 23-18,6064567890,3178901234,Caldas

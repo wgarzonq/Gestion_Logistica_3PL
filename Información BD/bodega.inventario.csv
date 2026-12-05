@@ -1,0 +1,11 @@
+_id,fecha,tMovimiento,cantidad,stock,producto,recepcion,usuario,data.motivo,data.ubicacion,data.observaciones
+6af9f7d7f3d3649ee588d95c,2026-10-19T19:30:00.000Z,ENT,120,120,6af9eff1f3d3649ee588d934,6af9f545f3d3649ee588d952,6af9ecf1f3d3649ee588d916,Ingreso inicial de mercancia,Bodega principal,Entrada por recepcion de proveedor
+6af9f7d7f3d3649ee588d95d,2026-10-21T16:30:00.000Z,ENT,240,240,6af9eff1f3d3649ee588d935,6af9f545f3d3649ee588d953,6af9ecf1f3d3649ee588d916,Recepcion de compra,Bodega de medicamentos,Ingreso de ibuprofeno
+6af9f7d7f3d3649ee588d95e,2026-10-23T21:10:00.000Z,SAL,35,205,6af9eff1f3d3649ee588d936,,6af9ecf1f3d3649ee588d916,Despacho interno,Bodega de suplementos,Salida para distribucion
+6af9f7d7f3d3649ee588d95f,2026-10-25T18:45:00.000Z,ENT,90,90,6af9eff1f3d3649ee588d937,6af9f545f3d3649ee588d954,6af9ecf1f3d3649ee588d916,Reposicion de inventario,Almacen de higiene,Ingreso de gel antibacterial
+6af9f7d7f3d3649ee588d960,2026-10-27T14:20:00.000Z,ENT,150,150,6af9eff1f3d3649ee588d938,6af9f545f3d3649ee588d955,6af9ecf1f3d3649ee588d916,Recepcion de compra,Bodega principal,Ingreso de nuevos productos por proveedor
+6af9f7d7f3d3649ee588d961,2026-10-29T15:15:00.000Z,SAL,40,110,6af9eff1f3d3649ee588d939,,6af9ecf1f3d3649ee588d91c,Despacho a cliente,Bodega principal,Salida de mercancia correspondiente a pedido
+6af9f7d7f3d3649ee588d962,2026-10-31T20:40:00.000Z,ENT,200,200,6af9eff1f3d3649ee588d93a,6af9f545f3d3649ee588d957,6af9ecf1f3d3649ee588d91c,Reposicion de inventario,Bodega de medicamentos,Ingreso de medicamentos para almacenamiento
+6af9f7d7f3d3649ee588d963,2026-11-02T13:50:00.000Z,SAL,55,145,6af9eff1f3d3649ee588d93b,,6af9ecf1f3d3649ee588d91c,Distribucion de mercancia,Bodega de medicamentos,Salida para despacho a punto de distribucion
+6af9f7d7f3d3649ee588d964,2026-11-04T17:25:00.000Z,ENT,300,300,6af9eff1f3d3649ee588d93c,6af9f545f3d3649ee588d958,6af9ecf1f3d3649ee588d91c,Ingreso por devolucion,Almacen de higiene,Mercancia devuelta y habilitada nuevamente para inventario
+6af9f7d7f3d3649ee588d965,2026-11-06T22:05:00.000Z,SAL,75,225,6af9eff1f3d3649ee588d93d,,6af9ecf1f3d3649ee588d91c,Despacho interno,Almacen de higiene,Salida de productos para abastecimiento interno
