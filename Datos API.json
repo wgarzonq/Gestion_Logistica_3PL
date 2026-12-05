@@ -1,0 +1,1567 @@
+{
+  "Usuarios": [
+    {
+      "p_nombre": "Carlos",
+      "s_nombre": "Andres",
+      "p_apellido": "Gomez",
+      "s_apellido": "Rodriguez",
+      "t_documento": "CC",
+      "n_documento": "1023456789",
+      "fNacimiento": "15/05/1995",
+      "correo": "carlos.gomez@example.com",
+      "n_telefono": "3001234567",
+      "en_linea": false,
+      "es_admin": false,
+      "habilitado": true,
+      "contra_temporal": false,
+      "fRegistro": "14/10/2026 13:30:00",
+      "contrasena": "Prueba123*"
+    },
+    {
+      "p_nombre": "Laura",
+      "s_nombre": "Camila",
+      "p_apellido": "Martinez",
+      "s_apellido": "Torres",
+      "t_documento": "CC",
+      "n_documento": "52789134",
+      "fNacimiento": "22/08/1998",
+      "correo": "laura.martinez@example.com",
+      "n_telefono": "3109876543",
+      "en_linea": true,
+      "es_admin": false,
+      "habilitado": true,
+      "contra_temporal": false,
+      "fRegistro": "14/10/2026 14:15:00",
+      "contrasena": "Laura456*"
+    },
+    {
+      "p_nombre": "Andres",
+      "s_nombre": "Felipe",
+      "p_apellido": "Ramirez",
+      "s_apellido": "Castro",
+      "t_documento": "CE",
+      "n_documento": "E987654321",
+      "fNacimiento": "03/12/2002",
+      "correo": "andres.ramirez@example.com",
+      "n_telefono": "3204567890",
+      "en_linea": false,
+      "es_admin": false,
+      "habilitado": true,
+      "contra_temporal": false,
+      "fRegistro": "14/10/2026 15:00:00",
+      "contrasena": "Andres789*"
+    },
+    {
+      "p_nombre": "Valentina",
+      "s_nombre": "Maria",
+      "p_apellido": "Perez",
+      "s_apellido": "Vargas",
+      "t_documento": "TI",
+      "n_documento": "1007654321",
+      "fNacimiento": "19/11/2000",
+      "correo": "valentina.perez@example.com",
+      "n_telefono": "3156543210",
+      "en_linea": false,
+      "es_admin": false,
+      "habilitado": true,
+      "contra_temporal": false,
+      "fRegistro": "14/10/2026 16:00:00",
+      "contrasena": "Valentina789*"
+    },
+    {
+      "p_nombre": "Daniel",
+      "s_nombre": "Alejandro",
+      "p_apellido": "Moreno",
+      "s_apellido": "Castillo",
+      "t_documento": "CC",
+      "n_documento": "1012345678",
+      "fNacimiento": "12/03/1994",
+      "correo": "daniel.moreno@example.com",
+      "n_telefono": "3014567890",
+      "en_linea": true,
+      "es_admin": true,
+      "habilitado": true,
+      "contra_temporal": false,
+      "fRegistro": "15/10/2026 08:30:00",
+      "contrasena": "Daniel123*"
+    },
+    {
+      "p_nombre": "Sofia",
+      "s_nombre": "Isabella",
+      "p_apellido": "Herrera",
+      "s_apellido": "Lopez",
+      "t_documento": "CC",
+      "n_documento": "1034567890",
+      "fNacimiento": "27/06/1997",
+      "correo": "sofia.herrera@example.com",
+      "n_telefono": "3125678901",
+      "en_linea": false,
+      "es_admin": false,
+      "habilitado": true,
+      "contra_temporal": false,
+      "fRegistro": "15/10/2026 09:15:00",
+      "contrasena": "Sofia456*"
+    },
+    {
+      "p_nombre": "Miguel",
+      "s_nombre": "Angel",
+      "p_apellido": "Sanchez",
+      "s_apellido": "Ramirez",
+      "t_documento": "CC",
+      "n_documento": "798456123",
+      "fNacimiento": "08/09/1992",
+      "correo": "miguel.sanchez@example.com",
+      "n_telefono": "3207894561",
+      "en_linea": false,
+      "es_admin": false,
+      "habilitado": true,
+      "contra_temporal": false,
+      "fRegistro": "15/10/2026 10:00:00",
+      "contrasena": "Miguel789*"
+    },
+    {
+      "p_nombre": "Camila",
+      "s_nombre": "Andrea",
+      "p_apellido": "Fernandez",
+      "s_apellido": "Rojas",
+      "t_documento": "TI",
+      "n_documento": "1023456780",
+      "fNacimiento": "14/02/2001",
+      "correo": "camila.fernandez@example.com",
+      "n_telefono": "3146789012",
+      "en_linea": true,
+      "es_admin": false,
+      "habilitado": true,
+      "contra_temporal": true,
+      "fRegistro": "15/10/2026 11:30:00",
+      "contrasena": "Camila123*"
+    },
+    {
+      "p_nombre": "Sebastian",
+      "s_nombre": "David",
+      "p_apellido": "Ortega",
+      "s_apellido": "Jimenez",
+      "t_documento": "CE",
+      "n_documento": "E123456789",
+      "fNacimiento": "30/07/1996",
+      "correo": "sebastian.ortega@example.com",
+      "n_telefono": "3008765432",
+      "en_linea": false,
+      "es_admin": false,
+      "habilitado": false,
+      "contra_temporal": false,
+      "fRegistro": "15/10/2026 13:45:00",
+      "contrasena": "Sebastian456*"
+    },
+    {
+      "p_nombre": "Natalia",
+      "s_nombre": "Alejandra",
+      "p_apellido": "Cortes",
+      "s_apellido": "Mendoza",
+      "t_documento": "CC",
+      "n_documento": "52345678",
+      "fNacimiento": "05/01/1999",
+      "correo": "natalia.cortes@example.com",
+      "n_telefono": "3167890123",
+      "en_linea": false,
+      "es_admin": false,
+      "habilitado": true,
+      "contra_temporal": false,
+      "fRegistro": "15/10/2026 15:20:00",
+      "contrasena": "Natalia789*"
+    },
+    {
+      "p_nombre": "William",
+      "s_nombre": "David",
+      "p_apellido": "Garzón",
+      "s_apellido": "Quevedo",
+      "t_documento": "CC",
+      "n_documento": "1045678912",
+      "fNacimiento": "12/03/1990",
+      "correo": "williamadmin@example.com",
+      "n_telefono": "3114567890",
+      "en_linea": false,
+      "es_admin": true,
+      "habilitado": true,
+      "contra_temporal": false,
+      "fRegistro": "25/10/2026 10:30:00",
+      "contrasena": "WilliamAdmin123*"
+    }
+  ],
+  "Empresas": [
+    {
+      "nombre": "Tecnologias Andinas SAS",
+      "n_nit": "901456789-1",
+      "correo": "contacto@tecnologiasandinas.example",
+      "pais": "Colombia",
+      "departamento": "Bogota",
+      "ciudad": "Bogota",
+      "direccion": "Calle 100 # 15-20",
+      "n_telefono1": "6014567890",
+      "n_telefono2": "3001234567"
+    },
+    {
+      "nombre": "Soluciones Digitales SAS",
+      "n_nit": "900123456-2",
+      "correo": "contacto@solucionesdigitales.example",
+      "pais": "Colombia",
+      "departamento": "Antioquía",
+      "ciudad": "Medellin",
+      "direccion": "Carrera 43A # 1-50",
+      "n_telefono1": "6044567890",
+      "n_telefono2": "3104567890"
+    },
+    {
+      "nombre": "Comercializadora del Norte LTDA",
+      "n_nit": "800234567-3",
+      "correo": "ventas@comercializadoranorte.example",
+      "pais": "Colombia",
+      "departamento": "Valle del Cauca",
+      "ciudad": "Cali",
+      "direccion": "Avenida 6N # 25-30",
+      "n_telefono1": "6025678901",
+      "n_telefono2": ""
+    },
+    {
+      "nombre": "Innovacion Empresarial SAS",
+      "n_nit": "901678234-5",
+      "correo": "info@innovacionempresarial.example",
+      "pais": "Colombia",
+      "departamento": "Santander",
+      "ciudad": "Bucaramanga",
+      "direccion": "Calle 36 # 27-15",
+      "n_telefono1": "6076789012"
+    },
+    {
+      "nombre": "Distribuciones Farmaceuticas del Centro SAS",
+      "n_nit": "901234567-8",
+      "correo": "contacto@distribucionescentro.example",
+      "pais": "Colombia",
+      "departamento": "Bogota",
+      "ciudad": "Bogota",
+      "direccion": "Carrera 30 # 45-60",
+      "n_telefono1": "6013456789",
+      "n_telefono2": "3112345678"
+    },
+    {
+      "nombre": "Logistica Integral Colombiana SAS",
+      "n_nit": "900876543-1",
+      "correo": "info@logisticaintegral.example",
+      "pais": "Colombia",
+      "departamento": "Atlantico",
+      "ciudad": "Barranquilla",
+      "direccion": "Calle 72 # 50-35",
+      "n_telefono1": "6053456789",
+      "n_telefono2": "3156789012"
+    },
+    {
+      "nombre": "Abastecimientos Medicos Nacionales LTDA",
+      "n_nit": "800345678-9",
+      "correo": "ventas@abastecimientosmedicos.example",
+      "pais": "Colombia",
+      "departamento": "Risaralda",
+      "ciudad": "Pereira",
+      "direccion": "Avenida Circunvalar # 12-40",
+      "n_telefono1": "6063456789",
+      "n_telefono2": "3204567891"
+    },
+    {
+      "nombre": "Importadora y Distribuidora del Pacifico SAS",
+      "n_nit": "901567890-3",
+      "correo": "contacto@importadorapacifico.example",
+      "pais": "Colombia",
+      "departamento": "Valle del Cauca",
+      "ciudad": "Buenaventura",
+      "direccion": "Carrera 3 # 8-25",
+      "n_telefono1": "6023456789",
+      "n_telefono2": "3185678901"
+    },
+    {
+      "nombre": "Suministros Industriales de Oriente SAS",
+      "n_nit": "900678912-4",
+      "correo": "comercial@suministrosoriente.example",
+      "pais": "Colombia",
+      "departamento": "Norte de Santander",
+      "ciudad": "Cucuta",
+      "direccion": "Avenida 0 # 15-42",
+      "n_telefono1": "6074567890",
+      "n_telefono2": ""
+    },
+    {
+      "nombre": "Central de Insumos y Servicios SAS",
+      "n_nit": "901789345-6",
+      "correo": "servicios@centralinsumos.example",
+      "pais": "Colombia",
+      "departamento": "Caldas",
+      "ciudad": "Manizales",
+      "direccion": "Calle 65 # 23-18",
+      "n_telefono1": "6064567890",
+      "n_telefono2": "3178901234"
+    }
+  ],
+  "Vinculaciones": [
+    {
+      "vinculado": true,
+      "es_representante": true,
+      "usuario": "ID generado por Mongo",
+      "empresa": "ID generado por Mongo",
+      "fecha": "14/10/2026 13:30:00"
+    },
+    {
+      "vinculado": true,
+      "es_representante": true,
+      "usuario": "ID generado por Mongo",
+      "empresa": "ID generado por Mongo",
+      "fecha": "14/10/2026 13:35:00"
+    },
+    {
+      "vinculado": true,
+      "es_representante": false,
+      "usuario": "ID generado por Mongo",
+      "empresa": "ID generado por Mongo",
+      "fecha": "14/10/2026 14:15:00"
+    },
+    {
+      "vinculado": true,
+      "es_representante": false,
+      "usuario": "ID generado por Mongo",
+      "empresa": "ID generado por Mongo",
+      "fecha": "14/10/2026 15:00:00"
+    },
+    {
+      "vinculado": true,
+      "es_representante": true,
+      "usuario": "ID generado por Mongo",
+      "empresa": "ID generado por Mongo",
+      "fecha": "15/10/2026 08:30:00"
+    },
+    {
+      "vinculado": true,
+      "es_representante": false,
+      "usuario": "ID generado por Mongo",
+      "empresa": "ID generado por Mongo",
+      "fecha": "15/10/2026 09:00:00"
+    },
+    {
+      "vinculado": true,
+      "es_representante": true,
+      "usuario": "ID generado por Mongo",
+      "empresa": "ID generado por Mongo",
+      "fecha": "15/10/2026 09:45:00"
+    },
+    {
+      "vinculado": true,
+      "es_representante": false,
+      "usuario": "ID generado por Mongo",
+      "empresa": "ID generado por Mongo",
+      "fecha": "15/10/2026 10:15:00"
+    },
+    {
+      "vinculado": false,
+      "es_representante": false,
+      "usuario": "ID generado por Mongo",
+      "empresa": "ID generado por Mongo",
+      "fecha": "15/10/2026 11:30:00"
+    },
+    {
+      "vinculado": true,
+      "es_representante": false,
+      "usuario": "ID generado por Mongo",
+      "empresa": "ID generado por Mongo",
+      "fecha": "15/10/2026 14:00:00"
+    }
+  ],
+  "Productos": [
+    {
+      "nombre": "Acetaminofen",
+      "categoria": "Medicamento",
+      "descripcion": "Analgesico y antipiretico para aliviar el dolor leve o moderado y reducir la fiebre.",
+      "presentacion": "Tabletas 500 mg",
+      "rsanitario": "INVIMA2024M001",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "marca": "SaludPlus",
+        "laboratorio": "Laboratorios Andinos"
+      }
+    },
+    {
+      "nombre": "Ibuprofeno",
+      "categoria": "Medicamento",
+      "descripcion": "Antiinflamatorio no esteroideo utilizado para aliviar el dolor y reducir la inflamacion.",
+      "presentacion": "Tabletas 400 mg",
+      "rsanitario": "INVIMA2024M002",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "marca": "FarmaVida",
+        "laboratorio": "Biofarma SAS"
+      }
+    },
+    {
+      "nombre": "Vitamina C",
+      "categoria": "Suplemento",
+      "descripcion": "Producto con vitamina C para complementar la ingesta diaria de este nutriente.",
+      "presentacion": "Tabletas 500 mg",
+      "rsanitario": "INVIMA2024M003",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "marca": "NutriSalud",
+        "laboratorio": "Nutricion Integral SAS"
+      }
+    },
+    {
+      "nombre": "Gel Antibacterial",
+      "categoria": "Higiene",
+      "descripcion": "Gel de uso externo para la higiene de las manos.",
+      "presentacion": "Frasco 250 ml",
+      "rsanitario": "NSOC2024M004",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "marca": "HigieneTotal",
+        "laboratorio": "Productos del Valle SAS"
+      }
+    },
+    {
+      "nombre": "Loratadina",
+      "categoria": "Medicamento",
+      "descripcion": "Antihistaminico utilizado para aliviar sintomas asociados a las alergias.",
+      "presentacion": "Tabletas 10 mg",
+      "rsanitario": "INVIMA2024M005",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "marca": "AlergoPlus",
+        "laboratorio": "Farmaceutica Nacional SAS"
+      }
+    },
+    {
+      "nombre": "Omeprazol",
+      "categoria": "Medicamento",
+      "descripcion": "Medicamento utilizado para disminuir la produccion de acido gastrico.",
+      "presentacion": "Capsulas 20 mg",
+      "rsanitario": "INVIMA2024M006",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "marca": "GastroVida",
+        "laboratorio": "Laboratorios Medifarma SAS"
+      }
+    },
+    {
+      "nombre": "Alcohol Antiseptico",
+      "categoria": "Higiene",
+      "descripcion": "Solucion de uso externo utilizada para la limpieza y desinfeccion de superficies y piel sana.",
+      "presentacion": "Frasco 500 ml",
+      "rsanitario": "NSOC2024M007",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "marca": "BioClean",
+        "laboratorio": "Productos Sanitarios del Norte SAS"
+      }
+    },
+    {
+      "nombre": "Multivitaminico",
+      "categoria": "Suplemento",
+      "descripcion": "Complemento nutricional que contiene diferentes vitaminas para apoyar la ingesta diaria de nutrientes.",
+      "presentacion": "Tabletas x 30",
+      "rsanitario": "INVIMA2024M008",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "marca": "VitaLife",
+        "laboratorio": "Nutricion Avanzada SAS"
+      }
+    },
+    {
+      "nombre": "Guantes de Nitrilo",
+      "categoria": "Insumo medico",
+      "descripcion": "Guantes desechables utilizados como elemento de proteccion durante procedimientos y actividades sanitarias.",
+      "presentacion": "Caja x 100 unidades",
+      "rsanitario": "INVIMA2024M011",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "marca": "SafeHands",
+        "laboratorio": "Insumos Medicos Colombianos SAS",
+        "talla": "M",
+        "material": "Nitrilo"
+      }
+    },
+    {
+      "nombre": "Suero Fisiologico",
+      "categoria": "Solucion",
+      "descripcion": "Solucion salina esteril utilizada en aplicaciones de uso medico segun indicacion profesional.",
+      "presentacion": "Bolsa 500 ml",
+      "rsanitario": "INVIMA2024M009",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "marca": "FisioSalud",
+        "laboratorio": "Soluciones Hospitalarias SAS"
+      }
+    }
+  ],
+  "Pedidos": [
+    {
+      "numero": "PED-2026-101",
+      "lote": "LOTE-OCT-101",
+      "fCreacion": "14/10/2026 13:30:00",
+      "fRequerimiento": "20/10/2026",
+      "cantidad": 125,
+      "pUnidad": 3200,
+      "pTotal": 400000,
+      "iva": 76000,
+      "producto": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "observaciones": "Pedido institucional de octubre",
+        "prioridad": "alta",
+        "sede": "Bogota"
+      }
+    },
+    {
+      "numero": "PED-2026-102",
+      "lote": "LOTE-OCT-102",
+      "fCreacion": "14/10/2026 14:15:00",
+      "fRequerimiento": "22/10/2026",
+      "cantidad": 240,
+      "pUnidad": 1850,
+      "pTotal": 444000,
+      "iva": 84360,
+      "producto": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "observaciones": "Abastecimiento para inventario",
+        "prioridad": "media",
+        "sede": "Medellin"
+      }
+    },
+    {
+      "numero": "PED-2026-103",
+      "lote": "LOTE-OCT-103",
+      "fCreacion": "14/10/2026 15:00:00",
+      "fRequerimiento": "25/10/2026",
+      "cantidad": 175,
+      "pUnidad": 1450,
+      "pTotal": 253750,
+      "iva": 48212.5,
+      "producto": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "observaciones": "Compra para distribución regional",
+        "prioridad": "baja",
+        "sede": "Cali"
+      }
+    },
+    {
+      "numero": "PED-2026-104",
+      "lote": "LOTE-OCT-104",
+      "fCreacion": "14/10/2026 16:00:00",
+      "fRequerimiento": "28/10/2026",
+      "cantidad": 80,
+      "pUnidad": 9200,
+      "pTotal": 736000,
+      "iva": 139840,
+      "producto": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "observaciones": "Reposicion de productos de higiene",
+        "prioridad": "urgente",
+        "sede": "Bucaramanga"
+      }
+    },
+    {
+      "numero": "PED-2026-105",
+      "lote": "LOTE-OCT-105",
+      "fCreacion": "15/10/2026 08:30:00",
+      "fRequerimiento": "30/10/2026",
+      "cantidad": 150,
+      "pUnidad": 2500,
+      "pTotal": 375000,
+      "iva": 71250,
+      "producto": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "observaciones": "Abastecimiento de medicamentos para nueva sede",
+        "prioridad": "alta",
+        "sede": "Barranquilla"
+      }
+    },
+    {
+      "numero": "PED-2026-106",
+      "lote": "LOTE-OCT-106",
+      "fCreacion": "15/10/2026 09:15:00",
+      "fRequerimiento": "02/11/2026",
+      "cantidad": 300,
+      "pUnidad": 1800,
+      "pTotal": 540000,
+      "iva": 102600,
+      "producto": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "observaciones": "Reposicion de inventario de suplementos nutricionales",
+        "prioridad": "media",
+        "sede": "Pereira"
+      }
+    },
+    {
+      "numero": "PED-2026-107",
+      "lote": "LOTE-OCT-107",
+      "fCreacion": "15/10/2026 10:00:00",
+      "fRequerimiento": "05/11/2026",
+      "cantidad": 95,
+      "pUnidad": 4200,
+      "pTotal": 399000,
+      "iva": 75810,
+      "producto": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "observaciones": "Compra de productos para distribucion hospitalaria",
+        "prioridad": "urgente",
+        "sede": "Cartagena"
+      }
+    },
+    {
+      "numero": "PED-2026-108",
+      "lote": "LOTE-OCT-108",
+      "fCreacion": "15/10/2026 11:30:00",
+      "fRequerimiento": "08/11/2026",
+      "cantidad": 220,
+      "pUnidad": 3200,
+      "pTotal": 704000,
+      "iva": 133760,
+      "producto": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "observaciones": "Pedido de productos para abastecimiento general",
+        "prioridad": "media",
+        "sede": "Manizales"
+      }
+    },
+    {
+      "numero": "PED-2026-109",
+      "lote": "LOTE-OCT-109",
+      "fCreacion": "15/10/2026 13:45:00",
+      "fRequerimiento": "12/11/2026",
+      "cantidad": 60,
+      "pUnidad": 12500,
+      "pTotal": 750000,
+      "iva": 142500,
+      "producto": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "observaciones": "Adquisicion de productos especializados para bodega",
+        "prioridad": "alta",
+        "sede": "Cucuta"
+      }
+    },
+    {
+      "numero": "PED-2026-110",
+      "lote": "LOTE-OCT-110",
+      "fCreacion": "15/10/2026 15:20:00",
+      "fRequerimiento": "15/11/2026",
+      "cantidad": 180,
+      "pUnidad": 2100,
+      "pTotal": 378000,
+      "iva": 71820,
+      "producto": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "observaciones": "Abastecimiento programado para distribucion mensual",
+        "prioridad": "baja",
+        "sede": "Santa Marta"
+      }
+    }
+  ],
+  "Conductores": [
+    {
+      "nombres": "Juan David",
+      "apellidos": "Moreno Castillo",
+      "t_documento": "CC",
+      "n_documento": "1032456789",
+      "arl": "Sura",
+      "eps": "Sanitas",
+      "telefono": "3004567890",
+      "placa": "ABC123",
+      "tVehiculo": "Camion",
+      "usuario": "ID generado por Mongo"
+    },
+    {
+      "nombres": "Andres Felipe",
+      "apellidos": "Ramirez Torres",
+      "t_documento": "CC",
+      "n_documento": "1023456789",
+      "arl": "Colmena",
+      "eps": "Nueva EPS",
+      "telefono": "3105678901",
+      "placa": "KLM456",
+      "tVehiculo": "Tractocamion",
+      "usuario": "ID generado por Mongo"
+    },
+    {
+      "nombres": "Maria Fernanda",
+      "apellidos": "Lopez Herrera",
+      "t_documento": "CE",
+      "n_documento": "E987654321",
+      "arl": "Bolivar",
+      "eps": "Compensar",
+      "telefono": "3206789012",
+      "placa": "XYZ789",
+      "tVehiculo": "Camioneta",
+      "usuario": "ID generado por Mongo"
+    },
+    {
+      "nombres": "Carlos Eduardo",
+      "apellidos": "Vargas Mendoza",
+      "t_documento": "PAS",
+      "n_documento": "PA1234567",
+      "arl": "Positiva",
+      "eps": "Famisanar",
+      "telefono": "3157890123",
+      "placa": "PQR321",
+      "tVehiculo": "Furgon",
+      "usuario": "ID generado por Mongo"
+    },
+    {
+      "nombres": "Sebastian Alejandro",
+      "apellidos": "Ortega Jimenez",
+      "t_documento": "CC",
+      "n_documento": "1014567890",
+      "arl": "Sura",
+      "eps": "Nueva EPS",
+      "telefono": "3012345678",
+      "placa": "DEF456",
+      "tVehiculo": "Camion",
+      "usuario": "ID generado por Mongo"
+    },
+    {
+      "nombres": "Daniel Mauricio",
+      "apellidos": "Castro Ramirez",
+      "t_documento": "CC",
+      "n_documento": "798456123",
+      "arl": "Colmena",
+      "eps": "Sanitas",
+      "telefono": "3123456789",
+      "placa": "GHI789",
+      "tVehiculo": "Tractocamion",
+      "usuario": "ID generado por Mongo"
+    },
+    {
+      "nombres": "Camila Andrea",
+      "apellidos": "Fernandez Rojas",
+      "t_documento": "CE",
+      "n_documento": "E123456789",
+      "arl": "Bolivar",
+      "eps": "Compensar",
+      "telefono": "3145678901",
+      "placa": "JKL234",
+      "tVehiculo": "Camioneta",
+      "usuario": "ID generado por Mongo"
+    },
+    {
+      "nombres": "Miguel Angel",
+      "apellidos": "Sanchez Torres",
+      "t_documento": "CC",
+      "n_documento": "1025678901",
+      "arl": "Positiva",
+      "eps": "Famisanar",
+      "telefono": "3167890123",
+      "placa": "MNO567",
+      "tVehiculo": "Furgon",
+      "usuario": "ID generado por Mongo"
+    },
+    {
+      "nombres": "Jorge Alberto",
+      "apellidos": "Cortes Mendoza",
+      "t_documento": "PAS",
+      "n_documento": "PA7654321",
+      "arl": "Sura",
+      "eps": "Salud Total",
+      "telefono": "3189012345",
+      "placa": "STU890",
+      "tVehiculo": "Camion",
+      "usuario": "ID generado por Mongo"
+    },
+    {
+      "nombres": "Natalia Andrea",
+      "apellidos": "Herrera Lopez",
+      "t_documento": "CC",
+      "n_documento": "523456789",
+      "arl": "Colmena",
+      "eps": "Nueva EPS",
+      "telefono": "3201234567",
+      "placa": "VWX123",
+      "tVehiculo": "Camioneta",
+      "usuario": "ID generado por Mongo"
+    }
+  ],
+  "recepciones": [
+    {
+      "remision": "REM-OCT-001",
+      "fRecogida": "18/10/2026",
+      "hRecogida": "08:15:00",
+      "vEstimado": "1200",
+      "fLlegada": "19/10/2026",
+      "hLlegada": "14:30:00",
+      "lote": "REC-LOTE-201",
+      "fFabricacion": "01/09/2026",
+      "fVencimiento": "01/09/2028",
+      "cantidad": 120,
+      "pUnidad": 2800,
+      "pTotal": 336000,
+      "iva": 63840,
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Terrestre",
+        "estado": "En transito",
+        "observaciones": "Recepcion de mercancia programada"
+      }
+    },
+    {
+      "remision": "REM-OCT-002",
+      "fRecogida": "20/10/2026",
+      "hRecogida": "06:45:00",
+      "vEstimado": "2500",
+      "fLlegada": "21/10/2026",
+      "hLlegada": "11:20:00",
+      "lote": "REC-LOTE-202",
+      "fFabricacion": "15/08/2026",
+      "fVencimiento": "15/08/2028",
+      "cantidad": 240,
+      "pUnidad": 1950,
+      "pTotal": 468000,
+      "iva": 88920,
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Terrestre",
+        "estado": "Recogido",
+        "observaciones": "Carga farmacéutica para distribución"
+      }
+    },
+    {
+      "remision": "REM-OCT-003",
+      "fRecogida": "22/10/2026",
+      "hRecogida": "09:30:00",
+      "vEstimado": "1800",
+      "fLlegada": "23/10/2026",
+      "hLlegada": "16:10:00",
+      "lote": "REC-LOTE-203",
+      "fFabricacion": "10/07/2026",
+      "fVencimiento": "10/07/2028",
+      "cantidad": 175,
+      "pUnidad": 1350,
+      "pTotal": 236250,
+      "iva": 44887.5,
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Terrestre",
+        "estado": "Pendiente de descarga",
+        "observaciones": "Transporte de suplemento nutricional"
+      }
+    },
+    {
+      "remision": "REM-OCT-004",
+      "fRecogida": "24/10/2026",
+      "hRecogida": "07:30:00",
+      "vEstimado": "3200",
+      "fLlegada": "25/10/2026",
+      "hLlegada": "13:45:00",
+      "lote": "REC-LOTE-204",
+      "fFabricacion": "05/10/2026",
+      "fVencimiento": "05/10/2028",
+      "cantidad": 90,
+      "pUnidad": 7800,
+      "pTotal": 702000,
+      "iva": 133380,
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Terrestre",
+        "estado": "Programado",
+        "observaciones": "Traslado de productos de higiene"
+      }
+    },
+    {
+      "remision": "REM-OCT-005",
+      "fRecogida": "26/10/2026",
+      "hRecogida": "08:00:00",
+      "vEstimado": "2100",
+      "fLlegada": "27/10/2026",
+      "hLlegada": "12:30:00",
+      "lote": "REC-LOTE-205",
+      "fFabricacion": "12/09/2026",
+      "fVencimiento": "12/09/2028",
+      "cantidad": 150,
+      "pUnidad": 2500,
+      "pTotal": 375000,
+      "iva": 71250,
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Terrestre",
+        "estado": "En transito",
+        "observaciones": "Recepcion de medicamentos para abastecimiento regional"
+      }
+    },
+    {
+      "remision": "REM-OCT-006",
+      "fRecogida": "27/10/2026",
+      "hRecogida": "06:30:00",
+      "vEstimado": "2800",
+      "fLlegada": "28/10/2026",
+      "hLlegada": "10:45:00",
+      "lote": "REC-LOTE-206",
+      "fFabricacion": "18/08/2026",
+      "fVencimiento": "18/08/2028",
+      "cantidad": 300,
+      "pUnidad": 1800,
+      "pTotal": 540000,
+      "iva": 102600,
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Terrestre",
+        "estado": "Recogido",
+        "observaciones": "Traslado de suplementos nutricionales desde proveedor"
+      }
+    },
+    {
+      "remision": "REM-OCT-007",
+      "fRecogida": "28/10/2026",
+      "hRecogida": "09:15:00",
+      "vEstimado": "1500",
+      "fLlegada": "29/10/2026",
+      "hLlegada": "15:20:00",
+      "lote": "REC-LOTE-207",
+      "fFabricacion": "20/09/2026",
+      "fVencimiento": "20/09/2028",
+      "cantidad": 95,
+      "pUnidad": 4200,
+      "pTotal": 399000,
+      "iva": 75810,
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Terrestre",
+        "estado": "Pendiente de descarga",
+        "observaciones": "Mercancia pendiente de verificacion en bodega"
+      }
+    },
+    {
+      "remision": "REM-OCT-008",
+      "fRecogida": "29/10/2026",
+      "hRecogida": "07:45:00",
+      "vEstimado": "3500",
+      "fLlegada": "30/10/2026",
+      "hLlegada": "13:15:00",
+      "lote": "REC-LOTE-208",
+      "fFabricacion": "01/10/2026",
+      "fVencimiento": "01/10/2028",
+      "cantidad": 220,
+      "pUnidad": 3200,
+      "pTotal": 704000,
+      "iva": 133760,
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Terrestre",
+        "estado": "Programado",
+        "observaciones": "Recepcion programada de productos de higiene"
+      }
+    },
+    {
+      "remision": "REM-OCT-009",
+      "fRecogida": "30/10/2026",
+      "hRecogida": "10:00:00",
+      "vEstimado": "1900",
+      "fLlegada": "31/10/2026",
+      "hLlegada": "16:40:00",
+      "lote": "REC-LOTE-209",
+      "fFabricacion": "15/09/2026",
+      "fVencimiento": "15/09/2028",
+      "cantidad": 60,
+      "pUnidad": 12500,
+      "pTotal": 750000,
+      "iva": 142500,
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Terrestre",
+        "estado": "En transito",
+        "observaciones": "Transporte de productos especializados para distribucion"
+      }
+    },
+    {
+      "remision": "REM-OCT-010",
+      "fRecogida": "31/10/2026",
+      "hRecogida": "08:30:00",
+      "vEstimado": "2600",
+      "fLlegada": "01/11/2026",
+      "hLlegada": "14:00:00",
+      "lote": "REC-LOTE-210",
+      "fFabricacion": "05/10/2026",
+      "fVencimiento": "05/10/2028",
+      "cantidad": 180,
+      "pUnidad": 2100,
+      "pTotal": 378000,
+      "iva": 71820,
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Terrestre",
+        "estado": "Entregado",
+        "observaciones": "Recepcion completada y mercancia entregada en bodega"
+      }
+    }
+  ],
+  "Inventario": [
+    {
+      "fecha": "19/10/2026 14:30:00",
+      "tMovimiento": "ENT",
+      "cantidad": 120,
+      "stock": 120,
+      "producto": "ID generado por Mongo",
+      "recepcion": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "motivo": "Ingreso inicial de mercancia",
+        "ubicacion": "Bodega principal",
+        "observaciones": "Entrada por recepcion de proveedor"
+      }
+    },
+    {
+      "fecha": "21/10/2026 11:30:00",
+      "tMovimiento": "ENT",
+      "cantidad": 240,
+      "stock": 240,
+      "producto": "ID generado por Mongo",
+      "recepcion": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "motivo": "Recepcion de compra",
+        "ubicacion": "Bodega de medicamentos",
+        "observaciones": "Ingreso de ibuprofeno"
+      }
+    },
+    {
+      "fecha": "23/10/2026 16:10:00",
+      "tMovimiento": "SAL",
+      "cantidad": 35,
+      "stock": 205,
+      "producto": "ID generado por Mongo",
+      "recepcion": "",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "motivo": "Despacho interno",
+        "ubicacion": "Bodega de suplementos",
+        "observaciones": "Salida para distribucion"
+      }
+    },
+    {
+      "fecha": "25/10/2026 13:45:00",
+      "tMovimiento": "ENT",
+      "cantidad": 90,
+      "stock": 90,
+      "producto": "ID generado por Mongo",
+      "recepcion": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "motivo": "Reposicion de inventario",
+        "ubicacion": "Almacen de higiene",
+        "observaciones": "Ingreso de gel antibacterial"
+      }
+    },
+    {
+      "fecha": "27/10/2026 09:20:00",
+      "tMovimiento": "ENT",
+      "cantidad": 150,
+      "stock": 150,
+      "producto": "ID generado por Mongo",
+      "recepcion": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "motivo": "Recepcion de compra",
+        "ubicacion": "Bodega principal",
+        "observaciones": "Ingreso de nuevos productos por proveedor"
+      }
+    },
+    {
+      "fecha": "29/10/2026 10:15:00",
+      "tMovimiento": "SAL",
+      "cantidad": 40,
+      "stock": 110,
+      "producto": "ID generado por Mongo",
+      "recepcion": "",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "motivo": "Despacho a cliente",
+        "ubicacion": "Bodega principal",
+        "observaciones": "Salida de mercancia correspondiente a pedido"
+      }
+    },
+    {
+      "fecha": "31/10/2026 15:40:00",
+      "tMovimiento": "ENT",
+      "cantidad": 200,
+      "stock": 200,
+      "producto": "ID generado por Mongo",
+      "recepcion": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "motivo": "Reposicion de inventario",
+        "ubicacion": "Bodega de medicamentos",
+        "observaciones": "Ingreso de medicamentos para almacenamiento"
+      }
+    },
+    {
+      "fecha": "02/11/2026 08:50:00",
+      "tMovimiento": "SAL",
+      "cantidad": 55,
+      "stock": 145,
+      "producto": "ID generado por Mongo",
+      "recepcion": "",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "motivo": "Distribucion de mercancia",
+        "ubicacion": "Bodega de medicamentos",
+        "observaciones": "Salida para despacho a punto de distribucion"
+      }
+    },
+    {
+      "fecha": "04/11/2026 12:25:00",
+      "tMovimiento": "ENT",
+      "cantidad": 300,
+      "stock": 300,
+      "producto": "ID generado por Mongo",
+      "recepcion": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "motivo": "Ingreso por devolucion",
+        "ubicacion": "Almacen de higiene",
+        "observaciones": "Mercancia devuelta y habilitada nuevamente para inventario"
+      }
+    },
+    {
+      "fecha": "06/11/2026 17:05:00",
+      "tMovimiento": "SAL",
+      "cantidad": 75,
+      "stock": 225,
+      "producto": "ID generado por Mongo",
+      "recepcion": "",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "motivo": "Despacho interno",
+        "ubicacion": "Almacen de higiene",
+        "observaciones": "Salida de productos para abastecimiento interno"
+      }
+    }
+  ],
+  "cross-dockings": [
+    {
+      "numero": "DOC-2026-13",
+      "fInicio": "01/11/2026",
+      "hInicio": "08:00:00",
+      "fFin": "01/11/2026",
+      "hFin": "10:30:00",
+      "tEstancia": 150,
+      "estado": "Finalizado",
+      "aAsignada": "Muelle-13",
+      "producto": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoOperacion": "Recepcion",
+        "observaciones": "Descarga de acetaminofen",
+        "zona": "Bodega central"
+      }
+    },
+    {
+      "numero": "DOC-2026-14",
+      "fInicio": "02/11/2026",
+      "hInicio": "07:15:00",
+      "fFin": "02/11/2026",
+      "hFin": "09:45:00",
+      "tEstancia": 150,
+      "estado": "Finalizado",
+      "aAsignada": "Muelle-14",
+      "producto": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoOperacion": "Descarga",
+        "observaciones": "Recepcion de ibuprofeno",
+        "zona": "Almacen farmaceutico"
+      }
+    },
+    {
+      "numero": "DOC-2026-15",
+      "fInicio": "03/11/2026",
+      "hInicio": "10:20:00",
+      "fFin": "03/11/2026",
+      "hFin": "13:00:00",
+      "tEstancia": 160,
+      "estado": "En proceso",
+      "aAsignada": "Muelle-15",
+      "producto": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoOperacion": "Abastecimiento",
+        "observaciones": "Recepcion de vitamina C",
+        "zona": "Almacen de suplementos"
+      }
+    },
+    {
+      "numero": "DOC-2026-16",
+      "fInicio": "04/11/2026",
+      "hInicio": "13:30:00",
+      "fFin": "04/11/2026",
+      "hFin": "16:00:00",
+      "tEstancia": 150,
+      "estado": "Programado",
+      "aAsignada": "Muelle-16",
+      "producto": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoOperacion": "Almacenamiento",
+        "observaciones": "Recepcion de gel antibacterial",
+        "zona": "Almacen de higiene"
+      }
+    },
+    {
+      "numero": "DOC-2026-17",
+      "fInicio": "05/11/2026",
+      "hInicio": "08:00:00",
+      "fFin": "05/11/2026",
+      "hFin": "10:15:00",
+      "tEstancia": 135,
+      "estado": "Finalizado",
+      "aAsignada": "Muelle-17",
+      "producto": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoOperacion": "Recepcion",
+        "observaciones": "Descarga de material medico quirurgico",
+        "zona": "Bodega central"
+      }
+    }
+  ],
+  "Alistamientos": [
+    {
+      "numero": "ALI-2026-01",
+      "tipo": "Preparacion",
+      "lote": "ALIS-OCT-301",
+      "fInicio": "05/11/2026",
+      "hInicio": "08:10:00",
+      "fFin": "05/11/2026",
+      "hFin": "09:25:00",
+      "estado": "Finalizado",
+      "aAsignada": "Zona-01",
+      "producto": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "actividad": "Preparacion de acetaminofen",
+        "ubicacion": "Area de alistamiento A",
+        "observaciones": "Pedido institucional listo para despacho"
+      }
+    },
+    {
+      "numero": "ALI-2026-02",
+      "tipo": "Picking",
+      "lote": "ALIS-OCT-302",
+      "fInicio": "06/11/2026",
+      "hInicio": "07:30:00",
+      "fFin": "06/11/2026",
+      "hFin": "09:00:00",
+      "estado": "Finalizado",
+      "aAsignada": "Zona-02",
+      "producto": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "actividad": "Seleccion de ibuprofeno",
+        "ubicacion": "Area de alistamiento B",
+        "observaciones": "Productos verificados y clasificados"
+      }
+    },
+    {
+      "numero": "ALI-2026-03",
+      "tipo": "Empaque",
+      "lote": "ALIS-OCT-303",
+      "fInicio": "07/11/2026",
+      "hInicio": "10:15:00",
+      "fFin": "07/11/2026",
+      "hFin": "11:40:00",
+      "estado": "En proceso",
+      "aAsignada": "Zona-03",
+      "producto": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "actividad": "Empaque de vitamina C",
+        "ubicacion": "Area de alistamiento C",
+        "observaciones": "Pendiente de inspeccion final"
+      }
+    },
+    {
+      "numero": "ALI-2026-04",
+      "tipo": "Etiquetado",
+      "lote": "ALIS-OCT-304",
+      "fInicio": "08/11/2026",
+      "hInicio": "13:30:00",
+      "fFin": "08/11/2026",
+      "hFin": "15:10:00",
+      "estado": "Programado",
+      "aAsignada": "Zona-04",
+      "producto": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "actividad": "Etiquetado de gel antibacterial",
+        "ubicacion": "Area de alistamiento D",
+        "observaciones": "Preparacion para distribucion regional"
+      }
+    },
+    {
+      "numero": "ALI-2026-05",
+      "tipo": "Preparacion",
+      "lote": "ALIS-OCT-305",
+      "fInicio": "09/11/2026",
+      "hInicio": "08:00:00",
+      "fFin": "09/11/2026",
+      "hFin": "09:30:00",
+      "estado": "Finalizado",
+      "aAsignada": "Zona-05",
+      "producto": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "actividad": "Preparacion de antibioticos",
+        "ubicacion": "Area de alistamiento A",
+        "observaciones": "Productos organizados para despacho hospitalario"
+      }
+    }
+  ],
+  "Despachos": [
+    {
+      "remision": "DES-OCT-001",
+      "fRecogida": "09/11/2026",
+      "hRecogida": "08:00:00",
+      "vEstimado": "1500",
+      "fLlegada": "10/11/2026",
+      "hLlegada": "11:30:00",
+      "lote": "DES-LOTE-401",
+      "fFabricacion": "01/09/2026",
+      "fVencimiento": "01/09/2028",
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Camion",
+        "destino": "Bogota",
+        "estadoDespacho": "En transito",
+        "observaciones": "Despacho de acetaminofen"
+      }
+    },
+    {
+      "remision": "DES-OCT-002",
+      "fRecogida": "11/11/2026",
+      "hRecogida": "06:45:00",
+      "vEstimado": "2200",
+      "fLlegada": "12/11/2026",
+      "hLlegada": "10:15:00",
+      "lote": "DES-LOTE-402",
+      "fFabricacion": "15/08/2026",
+      "fVencimiento": "15/08/2028",
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Tractocamion",
+        "destino": "Medellin",
+        "estadoDespacho": "Programado",
+        "observaciones": "Despacho de ibuprofeno"
+      }
+    },
+    {
+      "remision": "DES-OCT-003",
+      "fRecogida": "13/11/2026",
+      "hRecogida": "09:20:00",
+      "vEstimado": "1800",
+      "fLlegada": "14/11/2026",
+      "hLlegada": "14:40:00",
+      "lote": "DES-LOTE-403",
+      "fFabricacion": "10/07/2026",
+      "fVencimiento": "10/07/2028",
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Camioneta",
+        "destino": "Cali",
+        "estadoDespacho": "En preparacion",
+        "observaciones": "Despacho de vitamina C"
+      }
+    },
+    {
+      "remision": "DES-OCT-004",
+      "fRecogida": "15/11/2026",
+      "hRecogida": "07:10:00",
+      "vEstimado": "3000",
+      "fLlegada": "16/11/2026",
+      "hLlegada": "12:50:00",
+      "lote": "DES-LOTE-404",
+      "fFabricacion": "05/10/2026",
+      "fVencimiento": "05/10/2028",
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Furgon",
+        "destino": "Bucaramanga",
+        "estadoDespacho": "Pendiente de entrega",
+        "observaciones": "Despacho de gel antibacterial"
+      }
+    },
+    {
+      "remision": "DES-OCT-005",
+      "fRecogida": "17/11/2026",
+      "hRecogida": "08:15:00",
+      "vEstimado": "2500",
+      "fLlegada": "18/11/2026",
+      "hLlegada": "13:00:00",
+      "lote": "DES-LOTE-405",
+      "fFabricacion": "20/09/2026",
+      "fVencimiento": "20/09/2028",
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Camion",
+        "destino": "Barranquilla",
+        "estadoDespacho": "En transito",
+        "observaciones": "Despacho de antibioticos para distribucion hospitalaria"
+      }
+    },
+    {
+      "remision": "DES-OCT-006",
+      "fRecogida": "18/11/2026",
+      "hRecogida": "07:30:00",
+      "vEstimado": "1900",
+      "fLlegada": "19/11/2026",
+      "hLlegada": "11:45:00",
+      "lote": "DES-LOTE-406",
+      "fFabricacion": "12/08/2026",
+      "fVencimiento": "12/08/2028",
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Tractocamion",
+        "destino": "Cartagena",
+        "estadoDespacho": "Entregado",
+        "observaciones": "Despacho de material medico quirurgico"
+      }
+    },
+    {
+      "remision": "DES-OCT-007",
+      "fRecogida": "19/11/2026",
+      "hRecogida": "10:00:00",
+      "vEstimado": "1200",
+      "fLlegada": "20/11/2026",
+      "hLlegada": "15:20:00",
+      "lote": "DES-LOTE-407",
+      "fFabricacion": "03/10/2026",
+      "fVencimiento": "03/10/2028",
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Camioneta",
+        "destino": "Pereira",
+        "estadoDespacho": "En preparacion",
+        "observaciones": "Despacho de suplementos vitaminicos"
+      }
+    },
+    {
+      "remision": "DES-OCT-008",
+      "fRecogida": "20/11/2026",
+      "hRecogida": "06:50:00",
+      "vEstimado": "2800",
+      "fLlegada": "21/11/2026",
+      "hLlegada": "12:30:00",
+      "lote": "DES-LOTE-408",
+      "fFabricacion": "18/09/2026",
+      "fVencimiento": "18/09/2028",
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Furgon",
+        "destino": "Manizales",
+        "estadoDespacho": "Pendiente de entrega",
+        "observaciones": "Despacho de productos de higiene personal"
+      }
+    },
+    {
+      "remision": "DES-OCT-009",
+      "fRecogida": "21/11/2026",
+      "hRecogida": "09:10:00",
+      "vEstimado": "1600",
+      "fLlegada": "22/11/2026",
+      "hLlegada": "14:00:00",
+      "lote": "DES-LOTE-409",
+      "fFabricacion": "25/07/2026",
+      "fVencimiento": "25/07/2028",
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Camion",
+        "destino": "Ibague",
+        "estadoDespacho": "Entregado",
+        "observaciones": "Despacho de analgesicos y antiinflamatorios"
+      }
+    },
+    {
+      "remision": "DES-OCT-010",
+      "fRecogida": "22/11/2026",
+      "hRecogida": "08:40:00",
+      "vEstimado": "3200",
+      "fLlegada": "23/11/2026",
+      "hLlegada": "16:15:00",
+      "lote": "DES-LOTE-410",
+      "fFabricacion": "08/10/2026",
+      "fVencimiento": "08/10/2028",
+      "producto": "ID generado por Mongo",
+      "conductor": "ID generado por Mongo",
+      "pedido": "ID generado por Mongo",
+      "usuario": "ID generado por Mongo",
+      "data": {
+        "tipoTransporte": "Tractocamion",
+        "destino": "Cucuta",
+        "estadoDespacho": "En transito",
+        "observaciones": "Despacho de medicamentos y suministros farmaceuticos"
+      }
+    }
+  ]
+}
