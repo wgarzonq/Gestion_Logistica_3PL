@@ -5,66 +5,68 @@ Proyecto de software para los procesos de gestión logística de terceros; facil
 ## Programa: Ingeniería de Software
 ## Curso: Proyecto de Software
 
-## Objetivo General
+## Descripción del Problema
+Desde el 2023, al transitar por el frente de los dispensarios de medicamentos asociados a las EPS, se han evidenciado largas filas de un extremo a otro, un fenómeno anormal donde a comparación de algunos años el usuario solo registraba su turno y en menos de media hora se recibía los medicamentos completos para tratar alguna condición médica; a comparación de hoy en día que los pacientes reciben más comprobantes de medicamentos pendientes que los propios medicamentos (Díaz, 2025).
 
+La pregunta es quien es el principal responsable de la escases de los medicamentos que ha costado vidas, porque no solo, no se han suministrado los medicamentos no vitales sino no se suministran los medicamentos vitales para las enfermedades huérfanas y oncológicas; los medios de comunicación tradicionales como las mayores asociaciones comerciales en el país como lo es Fenalco, culpan directamente al gobierno nacional por el bajo incremento relacionado al giro del valor del UPC, la unidad de pago por capitación que anualmente reconoce un valor por cada usuario afiliado al sistema general de seguridad social para cumplir las prestaciones del plan de beneficios en salud, fijando un valor diario de $4.608 para el régimen contributivo y de $4.282 para el subsidiado datos tomados del año 2026 (Capital Inteligente, 2026); siendo este presupuesto girado a las EPS a través del Adres, la administradora de recursos para la salud y la cantidad es definida por el ministerio de la salud, teniendo en cuenta varios factores que impactan directamente el costo de la atención médica teniendo un crecimiento lento a lo acorde. Esta problemática sobre la dispensación correcta de los medicamentos, viene de otros factores incluso estatales antes del gobierno del 2022.
+
+El sistema de dispensación de medicamentos es un gran engranaje donde unos dependen de otros, cuando uno de los actores participantes llega a fallar, falla toda la red. Referente al estado la demora en el giro del valor anual de UPC hacia EPS, ocasiona a la limitación financiera para cumplir sus obligaciones hacia los usuarios, pero estas mismas acarrean deudas acumuladas hacia las IPS, farmacéuticas y gestores logísticos; obligando a sus aliados a suspender los servicios brindados hasta que haya un arreglo financiero para sus reanudaciones; llevando la peor parte del proceso los usuarios (Capital Inteligente, 2026). 
+La situación ha escalado al punto, que siete EPS están actualmente intervenidas por parte del gobierno nacional con constante monitoria por parte de la contraloría general de la república, el caso más reflejante de los problemas financieros de las EPS, está relacionado a la Nueva EPS donde la contraloría evidencia que entre diciembre del 2022 y marzo del 2025 la deuda de la entidad pasó de los $5,42 billones a los $21,37 billones, con el deterioro en su patrimonio de los $485.209 millones a un saldo en rojo de $6.25 billones; pasando por cuatro agentes interventores (Capital Inteligente, 2026).
+
+Otros factores de la mala dispensación en medicamentos, se debe a que las farmacéuticas mediante estrategias de mercadeo para buscar la mayor necesidad hacia un producto, compra las patentes genéricas sobre una receta y en esa transición de monopolización, genera que un fármaco determinado sea escaso en sus anteriores presentaciones, hasta completar los empalmes técnicos y legales para la nueva distribución; mencionando que los fármacos genéricos al haber una escases en fármacos importados, por parte del gobierno no habido un impulso hacia los laboratorios nacionales con tal de aumentar la producción de recetas de alta demanda (Soleibe, 2025).
+Añadido a ello, hay un exceso en la burocracia al registrar los productos ante el INVIMA durando seis meses la asignación de los nuevos registros sanitarios. La problemática en que se va a basar la solución de software a proponer es la efectiva gestión y trazabilidad en los procesos logísticos, donde aparte de las demandas financieras que necesitan los gestores logísticos de acuerdo a los incumplimientos de las EPS, hay el represamiento de la mercancía porque los registros se manejan mediante automatizaciones en Excel o SAP (Díaz, 2025).
+Enfocándose más en Excel, esta herramienta brinda un repertorio variado para los cálculos matemáticos y la toma de decisiones solidas mediante el análisis de datos, existiendo el problema que las automatizaciones en Excel no permiten el trabajo sincrónico mediante la conexión por SharePoint, generando fallas en la seguridad de los datos suministrados y dispersión de la información entre los usuarios (Madden, 2022). En cuanto a SAP, esta herramienta se puede personalizar brindando la seguridad que no brinda Excel, pero para los trabajadores su curva de aprendizaje es complicada, perdurando una demanda exigente sobre las especificaciones puntuales hacia los equipos de cómputo donde se usara (Programas Informáticos, 2024).
+
+## Objetivo General
 Desarrollar y validar un producto mínimo viable sobre la logística de terceros para la dispensación de medicamentos de forma oportuna que centralice la información operacional, permitiendo controlar los procesos prioritarios del movimiento y alistamiento de las mercancías, facilitando la consulta y la trazabilidad transparente.
 
 ## Objetivos Específicos 
-
 -	Identificar los requerimientos funcionales y no funcionales de los procesos logísticos seleccionados.
 -	Diseñar la arquitectura de software, el modelo de datos y las interfaces necesarias para la gestión centralizada de la información.
 -	Implementar tanto los módulos de autenticación de los usuarios como los módulos para los procesos de recepción a la bodega, movimientos, pedidos, alistamientos y despachos de las mercancías.
 -	Permitir que se importen procesos anteriores realizados mediante Excel, organizando la información para que sea compatible con la estructura del sistema.
 -	Evaluar el funcionamiento del producto mediante pruebas de funcionalidad, seguridad básica, integridad de datos y rendimiento.
 
-## Diagrama de Desglose EDT
-
-<img width="1024" height="768" alt="Image" src="https://github.com/user-attachments/assets/09d39562-4671-445c-8dcd-f662d5f40290" />
-
 ## Alcance
-
 El proyecto contempla el análisis, diseño, desarrollo y validación de un producto mínimo viable para la gestión de procesos logísticos de terceros, hacia la distribución de los productos fármacos tanto de necesidad vital como no vital. Permitiendo administrar los productos, controlar el inventario y seguir los pedidos realizados; para el cumplimiento oportuno de las entregas hacia los consumidores.
 
 El sistema incluirá la autenticación de los usuarios, control de acceso según sus roles, trazabilidad de las operaciones e importación controlada de la información trabajada previamente mediante archivos con extensión CSV de Excel, siempre que se cumpla la estructura definida predispuesta por el desarrollable.
 
 ### Elementos Fuera del Alcance
-
 Para el producto mínimo viable a desarrollar, solo se buscará que se cumpla los procesos logísticos de terceros básicos, por ello no se contempla el entrenamiento de modelos de Machine Learning y la integración con múltiples ERP.
+Restricciones
 
-### Restricciones
-
--	Tiempo: el desarrollo estará limitado por un periodo de tiempo mayor a 2 meses con trabajo intensivo, desde finales de septiembre del 2026 hasta los comienzos de diciembre del 2026.
--	Recursos: se utilizarán los recursos humanos, técnicos y económicos disponibles para el equipo de desarrollo.
--	Infraestructura: la disponibilidad del sistema dependerá de la configuración y continuidad de los servicios externos utilizados.
--	Funcionalidad: el producto mínimo viable cubrirá únicamente los procesos definidos como prioritarios.
+•	Tiempo: el desarrollo estará limitado por un periodo de tiempo mayor a 2 meses con trabajo intensivo, desde finales de septiembre del 2026 hasta los comienzos de diciembre del 2026.
+•	Recursos: se utilizarán los recursos humanos, técnicos y económicos disponibles para el equipo de desarrollo.
+•	Infraestructura: la disponibilidad del sistema dependerá de la configuración y continuidad de los servicios externos utilizados.
+•	Funcionalidad: el producto mínimo viable cubrirá únicamente los procesos definidos como prioritarios.
 
 ### Criterios de Aceptación
-
  El producto mínimo viable será aceptado cuando se demuestre, mediante pruebas documentadas, que:
--	Los usuarios pueden iniciar sesión y acceder únicamente a las funciones autorizadas para su rol.
--	Los productos pueden registrarse, consultarse y modificarse correctamente.
--	Los movimientos de inventario quedan registrados para su posterior consulta.
--	Las recepciones, despachos y el alistamiento de los pedidos puedan registrarse cambiando de estado según las reglas definidas.
--	La importación de archivos CSV cargue según lo esperado, informándole al usuario que datos cumplen con la estructura del sistema y cuáles no.
--	Los reportes presentan información consistente con los registros almacenados.
--	Las pruebas funcionales definidas para la versión inicial se ejecuten satisfactoriamente y sus resultados queden documentados.
+ 
+•	Los usuarios pueden iniciar sesión y acceder únicamente a las funciones autorizadas para su rol.
+•	Los productos pueden registrarse, consultarse y modificarse correctamente.
+•	Los movimientos de inventario quedan registrados para su posterior consulta.
+•	Las recepciones, despachos y el alistamiento de los pedidos puedan registrarse cambiando de estado según las reglas definidas.
+•	La importación de archivos CSV cargue según lo esperado, informándole al usuario que datos cumplen con la estructura del sistema y cuáles no.
+•	Los reportes presentan información consistente con los registros almacenados.
+•	Las pruebas funcionales definidas para la versión inicial se ejecuten satisfactoriamente y sus resultados queden documentados.
 
-## Cronograma
+## Arquitectura
+Título: Arquitectura V1 Tu3PL.
+https://drive.google.com/file/d/1k0acTOhpkqInCYIc4-SC25RsEu2XU-GB/view?usp=sharing
 
-El equipo de desarrollo estará conformado por:
--	1 desarrollador Front-End: Desarrolla e implementa las interfaces gráficas con las que interactúa el usuario.
--	1 desarrollador Back-End: Encargado de desarrollar la lógica de negocio del lado del servidor, implementar los servicios y las API y gestionar la comunicación entre las interfaces del usuario y la base de datos.
--	1 analista de datos: Estudia los requerimientos del cliente y del negocio para diseñar una estructura de datos coherente, organizada y eficiente.
--	1 diseñador UX/ UI: Diseña la experiencia de usuario y la interfaz de usuario, teniendo en cuenta las necesidades, las expectativas y la comodidad de las personas que utilizarán el aplicativo.
-Se define el equipo de desarrollo, porque en la realización del cronograma tanto las fases de trabajo como las actividades, están establecidas mediante la jerarquía presentada en el diagrama de desglose EDT, por ende, cada actividad debe tener una persona responsable en su llevada a cabo y la culminación.
+<img width="775" height="1225" alt="image" src="https://github.com/user-attachments/assets/a61c3a1b-df0d-4bb0-b2b4-2469832d1d16" />
 
-<img width="1062" height="333" alt="image" src="https://github.com/user-attachments/assets/0b8c33c8-1360-4a0f-9c77-2fb8607f31c5" />
-<img width="1058" height="338" alt="image" src="https://github.com/user-attachments/assets/1076b690-86e2-44fc-94bd-26b9e5788099" />
-<img width="1053" height="330" alt="image" src="https://github.com/user-attachments/assets/0e04c56a-8bf3-463f-aa78-cb46b73f0bec" />
-<img width="1055" height="331" alt="image" src="https://github.com/user-attachments/assets/0b5f0943-4484-41b9-9ee5-7a1555ddefc6" />
-<img width="1060" height="398" alt="image" src="https://github.com/user-attachments/assets/dfb9d07c-6fd3-43c5-be1c-8866e86cfb1b" />
-<img width="1060" height="400" alt="image" src="https://github.com/user-attachments/assets/4c62673e-ff39-4944-af04-79fd68560f10" />
-<img width="1058" height="694" alt="image" src="https://github.com/user-attachments/assets/87ab9d89-4b31-4e40-878f-970b7f5a9110" />
+La arquitectura por capas previa, es una propuesta de estructuración generada del resultado del desarrollo del entregable final confirmando que los componentes y los servicios utilizados en la misma están implementados dentro del desarrollo a código. Al llevar a código el proyecto no se tuvo en cuenta los principios de resiliencia, disponibilidad y seguridad; siendo los factores principales a tener en cuenta al diseñar arquitecturas, la escalabilidad si es pensada mediante la estructura de datos porque se usa Mongo DB, fraccionando las colecciones en caso de existir una alta demanda mediante los campos característicos correspondientes a cada proceso del aplicativo.
+El proyecto en su primera versión o prototipado lógico presenta una arquitectura monolítica, siendo todos los componentes parte de un mismo ecosistema enseñándole al interprete como será el flujo de los datos mientras se interactúa con la plataforma de la gestión logística de terceros; permitiendo con este primer diagrama la comprensión de lo entregado hasta el momento y que se formulen mejoras mediante otros tipos de arquitecturas ahora si teniendo identificando los elementos claves.
+En la arquitectura actual como todo trabaja al unisonó, al implementarse se presentarán problemas en la seguridad porque no se usa un servicio de autenticación sólido o de análisis sobre los flujos de datos entrantes hacia las capas de procesamiento de la información; también se presentan problemas en cuanto a la resiliencia en el momento que si llega a fallar un servicio, obligatoriamente toca comprender todo el proyecto para saber dónde se está generando el incidente que a diferencia de las arquitecturas como SOA o Microservicios; se identifica aisladamente el componente afectado.
+
+## Requisitos Funcionales
+<img width="1041" height="1350" alt="image" src="https://github.com/user-attachments/assets/72397c28-f5a3-4877-b932-3fc00046bf58" />
+<img width="1050" height="1281" alt="image" src="https://github.com/user-attachments/assets/62bb136d-c01f-49a5-8132-b861f384e2a1" />
+<img width="1044" height="1281" alt="image" src="https://github.com/user-attachments/assets/b828f9f7-ea74-4d16-965a-10f37a35b79e" />
+
 
 
 
