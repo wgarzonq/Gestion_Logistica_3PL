@@ -66,6 +66,24 @@ En la arquitectura actual como todo trabaja al unisonó, al implementarse se pre
 <img width="1041" height="1350" alt="image" src="https://github.com/user-attachments/assets/72397c28-f5a3-4877-b932-3fc00046bf58" />
 <img width="1050" height="1281" alt="image" src="https://github.com/user-attachments/assets/62bb136d-c01f-49a5-8132-b861f384e2a1" />
 <img width="1044" height="1281" alt="image" src="https://github.com/user-attachments/assets/b828f9f7-ea74-4d16-965a-10f37a35b79e" />
+<img width="1049" height="1315" alt="image" src="https://github.com/user-attachments/assets/d3cd33a1-8713-4b8b-974f-86fa68846419" />
+<img width="1041" height="1060" alt="image" src="https://github.com/user-attachments/assets/c5b5e3fe-b79e-4ff6-acb8-69d5fda6fbfc" />
+<img width="1034" height="1094" alt="image" src="https://github.com/user-attachments/assets/f945d48d-fb96-49b3-bbeb-3a691157b1fa" />
+<img width="1056" height="1094" alt="image" src="https://github.com/user-attachments/assets/50b314b0-bbac-4476-b1a0-ec841fa36e73" />
+<img width="1064" height="1094" alt="image" src="https://github.com/user-attachments/assets/89277195-7d6b-4c81-81fa-fcd125238284" />
+<img width="1043" height="1126" alt="image" src="https://github.com/user-attachments/assets/28a73447-b174-4c8e-a042-7c08f517a4ea" />
+<img width="1056" height="1077" alt="image" src="https://github.com/user-attachments/assets/f674b103-734c-4e89-8863-500f640e864d" />
+<img width="1050" height="1077" alt="image" src="https://github.com/user-attachments/assets/93298277-b867-4a2c-84f0-4a60b194246e" />
+<img width="1043" height="993" alt="image" src="https://github.com/user-attachments/assets/8b9adc14-f877-42e9-aebb-201772f9fdad" />
+<img width="1039" height="1029" alt="image" src="https://github.com/user-attachments/assets/c5c96acf-957c-4893-be64-8dfcab0643ee" />
+
+
+
+
+
+
+
+
 
 
 
