@@ -90,6 +90,249 @@ En la arquitectura actual como todo trabaja al unisonó, al implementarse se pre
 <img width="1040" height="1257" alt="image" src="https://github.com/user-attachments/assets/bdffd17f-b23c-453d-ba54-3aac28392ade" />
 <img width="1030" height="1257" alt="image" src="https://github.com/user-attachments/assets/7f0955fe-2b34-4a32-96e1-f787285c7274" />
 
+## Requisitos de Uso
+### Requisitos de Hardware
+-	Procesador Intel Core i5 / Ryzen 5 o versiones superiores.
+-	Memoria RAM de 8GB como mínimo, se recomienda tener en el dispositivo de cómputo un almacenamiento de RAM de 16GB.
+-	Almacenamiento de 20 GB libres como mínimo.
+-	Sistema operativo Windows en sus versiones 10/11, kernel de Linux o macOS.
+-	Señal de internet estable para el uso de los servicios externos, como las consultas generadas por Gemini AI.
+-	Dispositivo móvil sea Android o IOS para la realización de pruebas en dispositivos móviles.
+  
+### Requisitos de Software
+-	Node.js en su última versión LTS compatible con React Native Expo.
+-	Visual Studio Code.
+-	Python en su versión 3.11.2, debido a que en sus versiones posteriores se presentan fallas de compatibilidad con la librería Django Rest Framework.
+-	Android Studio, opcional si se quiere hacer ensayos del aplicativo mediante el uso del emulador en Android.
+-	Mongo Compass en su última versión.
+  
+## Lenguajes de Programación y Frameworks
+### JavaScript
+Es un lenguaje de programación ligero, interpretado o compilado justo a tiempo con funciones de primera clase. Mayormente relacionado para la construcción de páginas web, pero en muchos entornos fuera de los navegadores también es usado por sistemas como Node.js, Apache CouchDB y Adobe Acrobat (Mozilla, s.f).
+Las capacidades dinámicas de JavaScript incluyen la construcción de objetos en tiempos de ejecución, listas de parámetros variables, variables de función, creación dinámica de scripts mediante eval, introspección de objetos y la recuperación de código fuente (Mozilla, s.f).
+
+### Python
+Python es utilizado ampliamente para aplicaciones web, desarrollo de software, ciencia de datos y machine learning. Preferido por los desarrolladores porque es eficiente y de fácil curva de aprendizaje, además se puede ejecutar en muchas plataformas diferentes. Teniendo una accesibilidad gratuita que se integra bien a todos los tipos de sistemas aumentando la velocidad en el desarrollo (aws, s.f).
+Este lenguaje de programación permite que los desarrolladores sean más productivos escribiendo menos líneas de código a comparación de otros lenguajes, contando con una gran biblioteca estándar que contiene códigos reutilizables casi para cualquier tarea.
+
+### React Native
+Creado por Facebook y publicado en febrero de 2015, React Native es un framework para la creación de aplicaciones nativas para iOS y Android. Usando el lenguaje de programación JavaScript en lugar de usar Swift o Kotlin, entre otros lenguajes; siendo usado comúnmente para la creación de interfaces de usuario (codigofacilito, s.f).
+Un proyecto React Native puede contener código nativo en combinación con codificación JavaScript, dando a entender que al desarrollar un proyecto en JavaScript su compilación en dispositivo móvil podría ser en código JAVA; React Native tiene componentes como JavaScriptCore permitiendo ejecutar el código desarrollado en JavaScript por el navegador Safari perteneciente a Apple y React Native Bridge que es un puente encargado de comunicar el código desde la maquina virtual de JavaScript con el código nativo e incluyendo las APIs nativas de la plataforma en las que se ejecuta la aplicación (codigofacilito, s.f).
+
+### Django
+Es el framework web “todo incluido” del ecosistema Python, pensado para levantar aplicaciones robustas y escalables en poco tiempo. Su estructura MVT y sus funciones integradas evitan la dependencia de librería externas, aunque restan flexibilidad y rendimiento. Conveniente para proyectos grandes; para webs simples o en tiempo real (Fontela, 2024).
+Django implementa de forma nativa un sistema de administración automático, funcionalidades en la autenticación y los permisos, protección contra vulnerabilidades comunes con otras herramientas más permitiendo añadir funcionalidades rápidamente a cualquier aplicación creada con Python y Django (Fontela, 2024).
+
+## Estructura de Datos
+La propuesta sobre la realización de una plataforma para la centralización de los procesos logísticos de terceros con relación a la distribución de los medicamentos hacia los dispensarios finales, se ideo en el curso de bases de datos avanzadas empezando con la construcción de una estructura de datos NoSQL que permita la ejecución en producción de los procesos logísticos de forma ágil y disponible, mediante el fraccionamiento de las colecciones en un escalando horizontal establecido por el gestor de bases de datos o por el propio aplicativo teniendo en cuenta los rangos de fechas de la realización de los registros, los números de remisión en el caso de las recepciones y los despachos, las entradas y las salidas de los movimientos de las mercancías, entre otras combinaciones; se representa la estructura de escalamiento de datos desde el siguiente diagrama.
+
+<img width="975" height="302" alt="image" src="https://github.com/user-attachments/assets/2dcee444-2cbe-4fa0-a099-6e7fb2064ef1" />
+
+### MongoDB
+Es un sistema de gestión de bases de datos (DBMS) no relacional de código abierto que emplea documentos flexibles en lugar de tablas y filas, para el procesamiento con el almacenamiento de diversos formatos de datos (IBM, s.f).
+Mongo no requiere un sistema de administración de bases de datos relacional (RDBMS), por lo que proporciona un modelo de almacenamiento de datos elástico que permite a los usuarios almacenar y consultar tipos de datos multivariados con facilidad, no solo simplificando la administración de las bases de datos para los desarrolladores sino también crea un entorno altamente escalable para las aplicaciones y los servicios multiplataforma (IBM, s.f).
+
+## Instalación
+## Base de Datos
+Instalado Mongo Compass, se crea una nueva conexión básica como se ve en la imagen llamada “logística” donde albergará la base de datos conectada para el funcionamiento de la plataforma de la gestión logística tercerizada.
+
+<img width="1034" height="548" alt="image" src="https://github.com/user-attachments/assets/ffb137ba-33b0-4fc4-8c20-2f59c8bfd5ac" />
+
+Siempre al hacer uso de una base de datos su conexión perteneciente debe estar activa, al dar guardar en la configuración anterior se activa la conexión por si sola, pero si se vuelve a usar la base de datos, en el desplegable de la barra lateral se selecciona junto al título de la conexión la opción de “CONNECT” para que las bases de datos almacenadas en la conexión estén operativas.
+
+<img width="1035" height="547" alt="image" src="https://github.com/user-attachments/assets/af831fd3-b62f-41b1-83e6-dca05820dc51" />
+
+Si se usara el proyecto sin tener datos previamente almacenados, en el gestor de base de datos solo se deja la conexión para que al momento de realizar el primer registro se genera la base de datos por si sola, sino como se va a revisar la funcionalidad del proyecto con base al alcance planteado en la actividad dos se crea una base de datos llamada “bodega” junto con el documento “usuario”.
+
+<img width="1035" height="547" alt="image" src="https://github.com/user-attachments/assets/32cfebc0-bf7d-4d03-8b49-83838d0c9ad1" />
+<img width="1035" height="547" alt="image" src="https://github.com/user-attachments/assets/1b836c5d-1e90-4966-ab17-8ad029dbce1b" />
+
+En el repositorio de GitHub se encontrará una carpeta llamada “Información BD” conteniendo la información exportada de la base de datos trabajada en el desarrollo del entregable, por lo tanto, el proceso de importación ya teniendo la base de datos “bodega” con la primera colección llamada “usuario”, nos paramos sobre ella y en la barra de navegación en el apartado de “Collection” se selecciona la opción “Importar Data”.
+
+<img width="1035" height="547" alt="image" src="https://github.com/user-attachments/assets/32d18a62-7925-4568-ae3c-87ae534c1e74" />
+
+Desplegándose el explorador de archivos elegimos en la carpeta “Información BD” la base de datos correspondiente a la colección, no siendo confundida con los archivos con extensión .csv que son para importar los registros en masa dentro de la plataforma, para más claridad cada archivo requerido para la importación de las colecciones tendrán nombres como por ejemplo “bodega.usuario.csv”.
+
+<img width="1035" height="547" alt="image" src="https://github.com/user-attachments/assets/33f4f32e-82b4-4b4c-b511-0992565267e5" />
+
+Seleccionando el archivo aparecerá la configuración de la importación sobre la colección, con la posibilidad de cambiar los tipos de campos o ignorar si hay registros vacíos recomendando solo seleccionar la opción de importar sin alterar la configuración por defecto.
+
+Haciendo pruebas usando los endpoints de la API Django mediante las herramientas de prueba y depuración o usando las interfaces de usuario, si llega a fallar la conexión con la base de datos debido a que los tipos de campos establecidos en la importación no son compatibles con las que maneja el proyecto Back End, se realizaría una nueva importación estableciendo los tipos de campos como son manejados en el archivo Serializers.py de Django.
+
+Por lo general se usan los tipos de campo string, float, int, date time, boolean y object id; como su nombre lo indica este último corresponde a los identificadores, por ende, no se modifica en las importaciones.
+
+<img width="1035" height="547" alt="image" src="https://github.com/user-attachments/assets/556234ca-37fd-4358-9ea1-dbe6286046ac" />
+
+Al seleccionar en la opción “Import”, ya quedarían los registros almacenados en la colección correspondiente donde Mongo notifica que el proceso se realizó con éxito indicando cuantos registros se importaron. 
+
+Por cada colección se cuentan con diez registros a excepción de la colección “usuario”, porque va anexado el registro correspondiente al administrador del sistema que no cuenta con una vinculación hacia alguna organización registrada; los nombres que deben llevar las colecciones dentro de la base de datos son:
+
+-	alistamiento.
+-	conductor.
+-	cross_docking.
+-	despacho.
+-	empresa.
+-	inventario.
+-	pedido.
+-	producto.
+-	recepción.
+-	usuario (siendo el ejemplo).
+-	vinculación.
+
+<img width="1035" height="547" alt="image" src="https://github.com/user-attachments/assets/b280441f-529c-4271-8df7-5ca52ac8815e" />
+
+### Back-End
+El Back-End es provisto por un proyecto Django con dos aplicaciones, la primera llamada “api” gestionando los procedimientos en relación a la lógica de negocio definidos en la base de datos y análisis donde mediante Gemini AI se genera una variedad de gráficos estadísticos incluyendo sus reportes correspondientes gracias a un prompt generado por el usuario; ambos aplicativos se comunican por la librería Django Rest Framework.
+
+Empezamos trabajando con el proyecto Django, accediendo a la carpeta contenedora desde el explorador de Windows y por el cmd se ejecuta el comando “code .” abriendo automáticamente el editor de código Visual Studio Code.
+
+<img width="1035" height="251" alt="image" src="https://github.com/user-attachments/assets/acd6f8ec-03e9-4ba1-8c58-301756001d21" />
+<img width="1035" height="307" alt="image" src="https://github.com/user-attachments/assets/860b88b3-a45a-4efc-b5fb-70dfdf864520" />
+
+El proyecto Django viene cargado con un archivo “requirements” conteniendo las librerías utilizadas con su respectivo versionado. Para realizar la instalación de las librerías se debe crear y activar el entorno virtual con los comandos.
+
+python311 -m venv venv
+.\venv\scripts\activate
+
+Con relación a la versión de Python, se debe actualizar dentro del entorno virtual el gestor de paquetes “pip” a su última versión.
+
+python311 -m pip install --upgrade pip
+
+Teniendo entorno virtual listo, se procede a la instalación de las librerías usadas con el comando.
+
+pip install -r requirements.txt
+
+Al finalizar la instalación del archivo “requeriments.txt “, se debe configurar el archivo “.env” de la manera como se indica en la siguiente imagen. Dentro del proyecto remoto se encuentra el archivo “.env.example” sin la configuración a enseñar porque debido a las políticas de GitHub al tener el api key correspondiente a los servicios de Gemini AI, no fue permitido realizar el almacenamiento del proyecto completo y de parte nuestra no hay inconveniente en compartir dicha llave; por ello en la ilustración se comparte la forma en que se debe configurar el archivo.
+
+<img width="1035" height="413" alt="image" src="https://github.com/user-attachments/assets/badc7ff5-edd0-4c72-a5d5-8898eca1bd4d" />
+
+Con todo ya preparado nada mas es ejecutar el comando “runserver” correspondiente a Django.
+
+python manage.py runserver
+
+Mediante una de las herramientas de prueba y depuración de APIs en este caso Thunder Client, ya se puede manipular la información de la base de datos desde el back end ejecutado gracias a los endpoints definidos; utilizando los métodos http como POST, GET, PUT y DELETE.
+
+<img width="1035" height="547" alt="image" src="https://github.com/user-attachments/assets/2b78e572-dd60-49b0-b773-84cff0e36572" />
+<img width="1034" height="495" alt="image" src="https://github.com/user-attachments/assets/858e7c51-8f85-4ea2-bd7c-c4914abd9be5" />
+
+Al evidenciar en la utilización del método GET direccionando la consulta hacia las recepciones, las relaciones entre los procesos logísticos se almacenan tipo como los muñecos rusos donde la figura mayor contiene a otras de menor tamaño hasta llegar a la más pequeña, esto es logrado porque en el body json correspondiente al nuevo registro de la recepción se agrega en el campo relacionado el id generado por Mongo del registro a vincular, el mismo proceso se realiza con todas las colecciones que contengan al menos una relación.
+
+<img width="1035" height="547" alt="image" src="https://github.com/user-attachments/assets/735907bf-06c0-4fd2-9778-92d531fd3a9b" />
+
+Relacionado a lo anterior se comparte un archivo en GitHub llamado “Datos API.json” con los cuerpos correspondientes a cada colección, de paso sirve como migración hacia las bases de datos si no se desea realizar el proceso desde Mongo Compass.  
+
+En la generación de los gráficos con la información referente a la lógica de negocio, solo se requiere armar un body json con la clave “Prompt” siendo su valor el requerimiento del balance correspondiente al endpoint donde se ejecutará por el método http “POST”; en caso si hace una petición diferente no se generará una respuesta de parte del agente.
+
+<img width="1035" height="547" alt="image" src="https://github.com/user-attachments/assets/2672f61d-7035-475b-b0e7-5d4dd42e31d6" />
+
+#### Endpoints Relacionados a la Lógica de Negocio.
+-	Usuarios.
+http://127.0.0.1:8000/api/usuarios/
+-	Empresas.
+http://127.0.0.1:8000/api/empresas/
+-	Vinculaciones.
+http://127.0.0.1:8000/api/vinculaciones/
+-	Productos.
+http://127.0.0.1:8000/api/productos/
+-	Pedidos.
+http://127.0.0.1:8000/api/pedidos/
+-	Conductores.
+http://127.0.0.1:8000/api/conductores/
+-	Recepciones.
+http://127.0.0.1:8000/api/recepciones/
+-	Inventarios.
+http://127.0.0.1:8000/api/inventarios/
+-	Cross Dockings.
+http://127.0.0.1:8000/api/dockings/
+-	Alistamientos.
+http://127.0.0.1:8000/api/alistamientos/
+-	Despachos.
+http://127.0.0.1:8000/api/despachos/
+
+#### Endpoints Relacionados a la Generación de Gráficos.
+-	Productos.
+http://127.0.0.1:8000/analisis/generate/productos/
+-	Pedidos.
+http://127.0.0.1:8000/analisis/generate/pedidos/
+-	Recepciones.
+http://127.0.0.1:8000/analisis/generate/recepciones/
+-	Inventarios.
+http://127.0.0.1:8000/analisis/generate/inventarios/
+-	Cross Dockings.
+http://127.0.0.1:8000/analisis/generate/dockings/
+-	Alistamientos.
+http://127.0.0.1:8000/analisis/generate/alistamientos/
+-	Despachos.
+http://127.0.0.1:8000/analisis/generate/despachos/
+
+### Front End
+Al igual que en el proyecto Back End de Django, se accede al directorio que aloja las interfaces graficas del proyecto con relación al prototipo de la actividad cuatro; el proyecto ejecutable tiene el nombre de “logistica3pl” donde se procede a abrir su estructura en el editor de código de Visual Studio Code.
+
+<img width="1035" height="547" alt="image" src="https://github.com/user-attachments/assets/0e0d86ee-475d-4625-974d-4f2372eb1958" />
+<img width="1035" height="276" alt="image" src="https://github.com/user-attachments/assets/79a0efd9-7188-4acd-bc5b-a2b6c2c0c6b1" />
+<img width="1035" height="547" alt="image" src="https://github.com/user-attachments/assets/d434f513-718b-49e5-8199-b527bbc6f785" />
+
+Para la instalación de las dependencias solo se necesita el siguiente comando.
+
+npm install
+
+Donde gracias al archivo package.json, se encuentran las librerías utilizadas para lograr el prototipado grafico generando que node.js realice su lectura instalando cada dependencia hacia la carpeta node_modules; simplificando el proceso en vez de realizarlo de forma manual, ya que como desarrolladores no tenemos en cuenta la totalidad de las librerías utilizadas también conociendo que en la creación del proyecto React Native; se instalan librerías por defecto.
+
+Finalizando la instalación de las dependencias, se realiza la ejecución del proyecto con el comando.
+
+npx expo start --web
+
+## Funcionalidad
+### Usuarios de Prueba
+#### Administrador.
+Correo Electrónico: williamadmin@example.com
+Contraseña: WilliamAdmin123*
+
+#### Representante.
+Correo Electrónico: carlos.gomez@example.com
+Contraseña: Prueba123*
+Usuario.
+Correo Electrónico: valentina.perez@example.com
+Contraseña: Valentina789*
+
+### Link del Video Explicativo
+Funcionalidad Entrega Final-20261206_164656-Grabación de la reunión.mp4
+
+<img width="1035" height="547" alt="image" src="https://github.com/user-attachments/assets/c61bad58-3c7e-47e3-8f9d-ed85a48594c6" />
+<img width="1035" height="547" alt="image" src="https://github.com/user-attachments/assets/3a66c3cd-48d0-4209-b5b0-ab0de9b963fd" />
+<img width="1034" height="515" alt="image" src="https://github.com/user-attachments/assets/c0c277dc-b3ab-437c-9c40-3539103477c6" />
+
+## Necesidades Futuras
+Para este primer entregable en contraste con la definición del alcance hecho desde la actividad dos, quedaron faltando los procesos de registro y edición hacia la totalidad de las conexiones con la configuración estructurada de las sesiones de usuario, porque actualmente la plataforma autentica, asigna la sesión dependiendo el rol y cierra la sesión en un formato básico demostrativo ajustándose al prototipado de la actividad cuatro, requiriendo utilizar un servicio de API Gateway como mínimo que permita una autenticación con la supervisión hacia las peticiones más segura.  Actualmente cuando la sesión se encuentra abierta, al recargar la página no se mantiene la autenticación; generando un conflicto hacia los componentes divididos dependiendo el rol del usuario identificado.
+
+Estamos hablando de disponibilidad en el alcance, sin contar con el uso de servicios externos donde en el entregable final solo se usó Gemini AI para generar la información estadística enfocada hacia los procesos logísticos concretos; la generación de los balances exportables en PDF se realiza desde el propio React con los resultados arrojados por la respuesta generada desde el modelo de inteligencia artificial, pero al ser un producto de software donde todos sus componentes dependen de otros se necesitaría una ingeniería inversa del mismo, ajustando los componentes ya implementados solventando las carencias que tiene la primera versión a vigente y se modele con base a los principios que debe regir una arquitectura de software de producción, resultando que a el producto de gestión logística se le pueda someter a altos flujos de trabajo.
+
+La estructura actual si podría ser un producto de software de provecho porque los tiempos de respuesta a los que se ha sometido y visto mediante el video han sido agiles, pero si se necesitaría que sea un aplicativo resiliente a fallos con una manutención donde la comprensión de las fallas no requiera un tiempo prolongado en su análisis.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
